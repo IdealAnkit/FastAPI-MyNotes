@@ -160,4 +160,13 @@ uvicorn main:app --reload
 
 Made with 💙 using **FastAPI** & **MongoDB**
 
+<br/>
+
+<img src="https://avatars.githubusercontent.com/u/155890684?v=4" width="50" style="border-radius: 50%"/>
+<br><b>👨‍💻 Development</b>
+<br><sub>
+<a href="https://github.com/IdealAnkit">IdealAnkit</a><br>
+Lead Developer
+</sub>
+
 </div>
